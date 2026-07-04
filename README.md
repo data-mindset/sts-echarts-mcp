@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/data-mindset-sts-echarts-mcp-badge.png)](https://mseep.ai/app/data-mindset-sts-echarts-mcp)
+
 # sts-echarts-mcp
 
 Generate visual charts using Apache ECharts with AI MCP dynamically for Smithery AI.
